@@ -1,16 +1,18 @@
-## Hi there 👋
-
-<!--
-**narik5757/narik5757** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[
+    {
+        "logo": "red",
+        "id": "1",
+        "status": "", 
+        "online": "700", 
+        "maxonline": "1000", 
+        "color": "ff0000", 
+        "x2": "true", 
+        "key": "1424", 
+        "name": "RUSSIA", 
+        "firstname": "Магадан", 
+        "secondname": "", 
+        "url": "magadan.blackrussia.online", 
+        "ip": "80.242.59.112",
+        "port": "7241"
+   }
+]
