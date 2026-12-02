@@ -1,9 +1,4 @@
 <html>
-<head>
-    <style>
-        pre {
-        }
-    </style>
 </head>
 <body>
     <pre id="jsonData"></pre>
