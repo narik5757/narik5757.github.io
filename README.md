@@ -1,5 +1,5 @@
-       [
-            {
+[
+    {
         "logo": "red",
         "id": "1",
         "status": "", 
@@ -14,5 +14,5 @@
         "url": "red.blackrussia.online", 
         "ip": "80.242.59.112",
         "port": "7241"
-            }
-        ]
+    }
+]
